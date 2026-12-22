@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download Burnout Paradise Remastered VR P81](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/download/burnout-vr-p81/BURNOUT_VR_P81_COCKPIT_PACING_20261221.zip)** · [Release notes](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/tag/burnout-vr-p81)
+>
+> The P81 cockpit playtest includes the launcher and the seat-height, glass and mirror adjustments.
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Burnout Paradise Remastered thread](https://discord.com/channels/747967102895390741/1566770303474864248)**
