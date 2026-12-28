@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **[Download Burnout Paradise Remastered VR P81](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/download/burnout-vr-p81/BURNOUT_VR_P81_COCKPIT_PACING_20261221.zip)** · [Release notes](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/tag/burnout-vr-p81)
+> **[Download Burnout Paradise Remastered VR P103](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/download/burnout-vr-p103/BURNOUT_VR_P103_RENDER_20261228.zip)** · [Release notes](https://github.com/Monsterdeadwood/BUrnOutPvr/releases/tag/burnout-vr-p103)
 >
-> The P81 cockpit playtest includes the launcher and the seat-height, glass and mirror adjustments.
+> P103 reduces CPU work when drawing repeated meshes in stereo. The cockpit, rear display and controls carry over from P102.
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Burnout Paradise Remastered thread](https://discord.com/channels/747967102895390741/1566770303474864248)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> Share feedback in the game’s Flat2VR thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Burnout Paradise Remastered VR" width="900">
@@ -36,7 +36,7 @@ Hit boost and see the exhaust behind the car in both eyes. Sun glare follows the
 ## Installation
 
 1. Install **Burnout Paradise Remastered** on PC.
-2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
+2. Extract the entire ZIP into a fresh folder. Leave the game path blank for automatic detection.
 3. Connect your PC VR headset, select a 64-bit OpenXR runtime, and run **`RUN.bat`** from the extracted mod folder.
 
 <a name="screenshots"></a>
